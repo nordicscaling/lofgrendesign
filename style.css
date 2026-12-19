@@ -2511,3 +2511,10 @@ nav {
     margin-top: .3rem
   }
 }
+.case-x{display:grid;grid-template-columns:200px 1fr auto;grid-template-areas:"k t l" "k d l";column-gap:40px;row-gap:8px;align-items:center;margin:28px 0 56px;padding:30px 0;border-top:1px solid rgba(238,235,229,.14);border-bottom:1px solid rgba(238,235,229,.14);color:var(--ivory)}
+.case-k{grid-area:k;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.case-t{grid-area:t;font-size:clamp(26px,3vw,38px);font-weight:700;letter-spacing:-.03em;line-height:1.1}
+.case-d{grid-area:d;font-size:16px;color:var(--dim);max-width:620px}
+.case-l{grid-area:l;font-size:15px;font-weight:600;white-space:nowrap;transition:transform .2s}
+.case-x:hover .case-l{transform:translateX(4px)}
+@media(max-width:800px){.case-x{grid-template-columns:1fr;grid-template-areas:"k" "t" "d" "l";row-gap:10px;padding:26px 0}.case-l{margin-top:6px}}
